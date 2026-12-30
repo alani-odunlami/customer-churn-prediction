@@ -303,7 +303,7 @@ The objective is to demonstrate the complete machine learning lifecycle, from pr
 
 ## Author
 
-**[Your Name]**
+**[Alani Odunlami]**
 
 Machine Learning | Data Science | Statistical Modelling | Data Engineering
 
