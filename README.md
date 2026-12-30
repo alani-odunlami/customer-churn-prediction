@@ -307,4 +307,4 @@ The objective is to demonstrate the complete machine learning lifecycle, from pr
 
 Machine Learning | Data Science | Statistical Modelling | Data Engineering
 
-[GitHub Profile](https://github.com/<your-username>)
+[GitHub Profile](https://github.com/alani-odunlami)
