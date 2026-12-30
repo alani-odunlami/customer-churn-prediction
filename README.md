@@ -295,9 +295,6 @@ Potential extensions include:
 
 **Status:** In progress
 
-This project is part of a six-month Machine Learning and Data Science development programme focused on building practical machine learning and engineering capabilities.
-
-The objective is to demonstrate the complete machine learning lifecycle, from problem definition and data preparation through model development, evaluation and interpretation.
 
 ---
 
